@@ -27,7 +27,7 @@
     "jsdom": "31.3.0",
     "lucide-svelte": "1.0.1",
     "npm-run-all2": "9.1.0",
-    "sort-package-json": "4.2.0",
+    "sort-package-json": "4.2.1",
     "svelte": "5.63.0",
     "svelte-check": "4.8.1",
     "typescript": "6.0.3",
